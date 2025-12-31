@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <title>KuroKami | Manhwa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">❄ KuroKami</div>
+  <input type="text" id="searchInput" placeholder="Manhwa qidirish...">
+</header>
+
+<section class="top5">
+  <div class="top5-frame">
+    <img id="topCover" src="manhwa/solo-leveling/cover.jpg">
+    <div class="top-info">
+      <h2 id="topTitle">Solo Leveling</h2>
+      <p id="topDesc">Dungeon va cheksiz kuch sari yo‘l.</p>
+      <div class="meta">⭐ <span id="topRate">9.8</span> 👁 <span id="topViews">2.3M</span></div>
+      <button class="read-btn" onclick="openManhwa('solo-leveling')">O‘QISH</button>
+    </div>
+  </div>
+</section>
+
+<main class="manhwa-list">
+  <div class="manhwa-card" onclick="openManhwa('solo-leveling')">
+    <img src="manhwa/solo-leveling/cover.jpg">
+    <h3>Solo Leveling</h3>
+    <p>📄 1 bob</p>
+    <p>⭐ 9.8 | 👁 2.3M</p>
+  </div>
+</main>
+
+<canvas id="snowCanvas"></canvas>
+
+<section id="manhwaView" class="manhwa-page" style="display:none">
+  <button class="back-btn" onclick="goHome()">⬅ Orqaga</button>
+  <div class="manhwa-header">
+    <img id="mCover" class="manhwa-cover">
+    <div class="manhwa-info">
+      <h1 id="mTitle"></h1>
+      <div id="mGenres" class="tags"></div>
+      <p id="mDesc"></p>
+      <div id="mStats"></div>
+    </div>
+  </div>
+  <h2>Boblar</h2>
+  <div id="chapterList" class="chapters"></div>
+</section>
+
+<section id="readerView" class="manhwa-page" style="display:none">
+  <button class="back-btn" onclick="backToManhwa()">⬅ Boblar</button>
+  <h1 id="readerTitle"></h1>
+  <div id="readerImages" class="reader-images"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>

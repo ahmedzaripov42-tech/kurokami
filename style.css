@@ -1,0 +1,28 @@
+body{margin:0;font-family:Arial;background:#0b0f19;color:#fff}
+.header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#060912}
+.logo{font-weight:bold}
+.header input{padding:8px;border-radius:6px;border:none}
+
+.top5{display:flex;justify-content:center;margin:20px}
+.top5-frame{display:flex;gap:20px;background:#11162a;padding:20px;border-radius:14px}
+.top5-frame img{width:260px;border-radius:12px}
+.read-btn{padding:10px 18px;background:crimson;border:none;border-radius:10px;color:#fff;cursor:pointer}
+
+.manhwa-list{display:grid;grid-template-columns:repeat(auto-fill,180px);gap:20px;padding:20px;justify-content:center}
+.manhwa-card{background:#12172d;border-radius:12px;padding:10px;cursor:pointer}
+.manhwa-card img{width:100%;border-radius:10px}
+
+.manhwa-page{max-width:1000px;margin:auto;padding:20px}
+.manhwa-header{display:flex;gap:20px}
+.manhwa-cover{width:240px;border-radius:12px}
+
+.chapters{display:grid;grid-template-columns:repeat(auto-fill,120px);gap:10px}
+.chapters a{background:#1a2038;color:#fff;text-decoration:none;padding:12px;text-align:center;border-radius:10px}
+.chapters a:hover{background:crimson}
+
+.reader-images{display:flex;flex-direction:column;gap:18px;margin-top:20px}
+.reader-images img{width:100%;border-radius:10px}
+
+.back-btn{background:none;border:1px solid #555;color:#fff;padding:8px 14px;border-radius:8px;cursor:pointer;margin-bottom:15px}
+
+.genre-fantasy{background:radial-gradient(circle at top,#2d3a78,#060912)}
